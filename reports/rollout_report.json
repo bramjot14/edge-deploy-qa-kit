@@ -1,0 +1,31 @@
+{
+  "release_version": "4.3.0",
+  "upgraded": [
+    {
+      "hostname": "enc-qa-01",
+      "result": "upgraded",
+      "version": "4.3.0"
+    }
+  ],
+  "skipped": [
+    {
+      "hostname": "mv-qa-02",
+      "result": "skipped",
+      "reason": "Device state must be idle before upgrade. Observed: maintenance."
+    },
+    {
+      "hostname": "gw-stage-01",
+      "result": "skipped",
+      "reason": "Unsupported device type: gateway.; Unsupported model: EVT-GW-5.; Insufficient RAM: 4 GB.; Insufficient disk: 32 GB.; Missing required ports: [443]."
+    },
+    {
+      "hostname": "playout-01",
+      "result": "skipped",
+      "reason": "Device is blocked for maintenance or policy reasons."
+    }
+  ],
+  "summary": {
+    "upgraded_count": 1,
+    "skipped_count": 3
+  }
+}

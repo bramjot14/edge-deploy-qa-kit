@@ -1,0 +1,25 @@
+{
+  "version": "4.3.0",
+  "supported_models": [
+    "EVT-ENC-200",
+    "EVT-MV-10",
+    "EVT-PLAY-100"
+  ],
+  "supported_os": [
+    "ubuntu",
+    "windows"
+  ],
+  "minimum_ram_gb": 8,
+  "minimum_disk_gb": 40,
+  "required_ports": [
+    22,
+    443
+  ],
+  "target_device_types": [
+    "encoder",
+    "multiviewer",
+    "playout"
+  ],
+  "checksum": "sha256:4e7c7cf9091fb28a0d0b81e1ef82c1f21727dc0d4ac7cb36b3cfa02d1e750777",
+  "customer_standard": "Only idle, compatible, policy-approved devices with required access and resources may be upgraded."
+}

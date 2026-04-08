@@ -1,0 +1,49 @@
+{
+  "release_version": "4.3.0",
+  "customer_standard": "Only idle, compatible, policy-approved devices with required access and resources may be upgraded.",
+  "total_devices": 4,
+  "passed_count": 1,
+  "failed_count": 3,
+  "results": [
+    {
+      "hostname": "enc-qa-01",
+      "passed": true,
+      "reasons": [
+        "Ready for upgrade."
+      ],
+      "target_version": "4.3.0",
+      "site": "Toronto Lab"
+    },
+    {
+      "hostname": "mv-qa-02",
+      "passed": false,
+      "reasons": [
+        "Device state must be idle before upgrade. Observed: maintenance."
+      ],
+      "target_version": "4.3.0",
+      "site": "Burlington QA"
+    },
+    {
+      "hostname": "gw-stage-01",
+      "passed": false,
+      "reasons": [
+        "Unsupported device type: gateway.",
+        "Unsupported model: EVT-GW-5.",
+        "Insufficient RAM: 4 GB.",
+        "Insufficient disk: 32 GB.",
+        "Missing required ports: [443]."
+      ],
+      "target_version": "4.3.0",
+      "site": "London Lab"
+    },
+    {
+      "hostname": "playout-01",
+      "passed": false,
+      "reasons": [
+        "Device is blocked for maintenance or policy reasons."
+      ],
+      "target_version": "4.3.0",
+      "site": "UK Remote QA"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+python -m edge_deploy_qa.cli verify `
+  --inventory inventory/devices.json `
+  --release releases/release_2026_04.json `
+  --json-out reports/verification_report.json
